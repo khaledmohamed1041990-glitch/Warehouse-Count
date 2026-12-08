@@ -32,6 +32,10 @@ jobs:
 
       - name: Accept Android SDK licenses
         run: yes | sdkmanager --licenses
+        
+
+       
+        
 
       - name: Build APK
         run: gradle assembleDebug --no-daemon
